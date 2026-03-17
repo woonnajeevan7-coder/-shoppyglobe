@@ -1,5 +1,7 @@
 # 🌍 ShoppyGlobe E-commerce Project
 
+**GitHub Repository:** [https://github.com/woonnajeevan7-coder/-shoppyglobe](https://github.com/woonnajeevan7-coder/-shoppyglobe)
+
 ShoppyGlobe is a full-stack e-commerce application built with a React/Vite frontend and a Node.js/Express backend running on MongoDB.
 
 ## 📁 Complete Project Structure
@@ -122,3 +124,4 @@ All requests inside the frontend are automatically proxied to the backend via Vi
 * `POST /api/cart` - Add an item to the cart.
 * `PUT /api/cart/:id` - Update the quantity of a specific cart item.
 * `DELETE /api/cart/:id` - Remove an item from the cart.
+
