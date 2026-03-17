@@ -1,0 +1,89 @@
+/* ===== CSS Variables ===== */
+:root {
+  --cream: #faf8f5;
+  --ink: #1a1614;
+  --ink-light: #4a4240;
+  --accent: #c9452a;
+  --accent-hover: #a83520;
+  --gold: #d4a853;
+  --border: #e8e2db;
+  --card-bg: #ffffff;
+  --shadow-sm: 0 2px 12px rgba(26,22,20,0.06);
+  --shadow-md: 0 8px 32px rgba(26,22,20,0.10);
+  --shadow-lg: 0 20px 60px rgba(26,22,20,0.14);
+  --radius: 12px;
+  --radius-sm: 6px;
+  --font-display: 'Playfair Display', serif;
+  --font-body: 'DM Sans', sans-serif;
+  --header-h: 72px;
+  --max-w: 1320px;
+  --transition: all 0.22s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-body);
+  background: var(--cream);
+  color: var(--ink);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { text-decoration: none; color: inherit; }
+button { cursor: pointer; font-family: var(--font-body); }
+img { display: block; }
+
+.main-content {
+  min-height: calc(100vh - var(--header-h));
+  padding: 40px 24px 80px;
+  max-width: var(--max-w);
+  margin: 0 auto;
+}
+
+/* Error / Empty states */
+.error-state, .cart-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  min-height: 50vh;
+  text-align: center;
+  color: var(--ink-light);
+}
+.error-state { font-size: 1.1rem; }
+.empty-icon { font-size: 4rem; }
+.cart-empty h2 {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  color: var(--ink);
+}
+.cart-empty p { color: var(--ink-light); }
+
+.continue-btn {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 12px 32px;
+  background: var(--ink);
+  color: #fff;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  transition: var(--transition);
+}
+.continue-btn:hover { background: var(--accent); }
+
+/* Free shipping tag */
+.free-shipping, .free-label { color: #2d7a3a; font-weight: 600; }
+
+/* Responsive base */
+@media (max-width: 768px) {
+  .main-content { padding: 24px 16px 60px; }
+}
